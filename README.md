@@ -36,8 +36,8 @@ My interests include:
 
 <p align="left">
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img width="450" height="300" src="https://github.com/user-attachments/assets/beed4941-9803-4727-93ad-d50d6e15de5d" /> &nbsp;&nbsp;&nbsp;&nbsp;
-<img width="450" height="300" src="https://github.com/user-attachments/assets/cb614793-7fc5-4772-8159-60a896f3afb9" />
+<img width="300" height="300" src="https://github.com/user-attachments/assets/beed4941-9803-4727-93ad-d50d6e15de5d" /> &nbsp;&nbsp;&nbsp;&nbsp;
+<img width="300" height="300" src="https://github.com/user-attachments/assets/cb614793-7fc5-4772-8159-60a896f3afb9" />
 </p>
 
 I came for the degree, stayed for the degree.
