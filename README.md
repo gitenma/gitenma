@@ -7,7 +7,10 @@
 
 <h5> 🌐 Let's Connect: </h5>
 
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/thechampcord) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/raszpberry) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/thechamphub) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:champgmail@gmail.com) 
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:champgmail@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/thechamphub)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/raszpberry)
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/thechampcord) 
 
 
 <h3> 🗣️ About me:</h3> 
@@ -16,8 +19,11 @@ I'm a developer who loves cats and enjoys solving real-world problems with techn
 
 
 My interests include:
-- Artificial Intelligence
+
+- Software Testing/Quality Analysis
+- Data Analysis
 - Full-Stack Web Development
+- Artificial Intelligence
 - Computer Vision
 - Cats
 - UI/UX Design
@@ -40,7 +46,7 @@ My interests include:
 <img width="300" height="300" src="https://github.com/user-attachments/assets/cb614793-7fc5-4772-8159-60a896f3afb9" />
 </p>
 
-I came for the degree, stayed for the degree.
+I came for the degree, stayed for the degree :|
 <br>
 
 
