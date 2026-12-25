@@ -1,9 +1,4 @@
-<div align="center">
 
-<a href="https://github.com/gitenma/RIPPLES">
-</a>
-
-</div>
 
 <h1 align="center">Hi, I'm Champ 👋</h1>
 <h3 align ="center"> Student | Making computers do the hard work</h3>
@@ -23,11 +18,9 @@ I'm a developer who loves cats and enjoys solving real-world problems with techn
 
 
 <p align="center">
-  <img
-    src="https://github.com/user-attachments/assets/f53568d0-9741-472e-99ad-c5a2c80ab188"
-    alt="Coding Cat"
-    width="350"
-  />
+ <img width="400" height="500" alt="f0e0556b980996b31138dbe577472187_540w (1)" src="https://github.com/user-attachments/assets/beed4941-9803-4727-93ad-d50d6e15de5d" />
+
+
 </p>
 
 My interests include:
