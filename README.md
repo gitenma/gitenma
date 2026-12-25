@@ -13,15 +13,7 @@
 <h3> 🗣️ About me:</h3> 
 
 I'm a developer who loves cats and enjoys solving real-world problems with technology.
-<br>
 
-
-
-<p align="center">
- <img width="400" height="500" alt="f0e0556b980996b31138dbe577472187_540w (1)" src="https://github.com/user-attachments/assets/beed4941-9803-4727-93ad-d50d6e15de5d" />
-
-
-</p>
 
 My interests include:
 - Artificial Intelligence
@@ -32,6 +24,21 @@ My interests include:
 - Open Source
 - Hackathons
   
+<br>
+
+
+<div align="left">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<span style="display:inline-block;width:400px;text-align:;"><b>Mondays</b></span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<span style="display:inline-block;width:400px;text-align:;"><b>Sundays</b></span>
+</div>
+
+<p align="left">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img width="450" height="300" src="https://github.com/user-attachments/assets/beed4941-9803-4727-93ad-d50d6e15de5d" /> &nbsp;&nbsp;&nbsp;&nbsp;
+<img width="450" height="300" src="https://github.com/user-attachments/assets/cb614793-7fc5-4772-8159-60a896f3afb9" />
+</p>
 
 I came for the degree, stayed for the degree.
 <br>
